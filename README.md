@@ -1,5 +1,5 @@
 **ĐỀ TÀI XÂY DỰNG WEBSITE MÓN ĂN**
-# 🍜 BÀI GIỚI THIỆU DỰ ÁN: WEBSITE "FOOD BÁ KHÍ"
+# 🍜 BÀI GIỚI THIỆU DỰ ÁN: WEBSITE "TEAM FOOD"
 > **Môn học:** Phát triển ứng dụng Web với Python & Django  
 > **Sinh viên Nhóm 5:** 1.Trần Văn Anh Khoa , 2. Đỗ Văn Hậu , 3. Võ Hoàng Khanh , 4.Nguyễn Gia Huy
 > **Lớp:** IT25M — Phân hiệu Trường Đại học Đông Á  
@@ -11,7 +11,7 @@
 
 Kính chào Thầy giáo và các bạn! 
 
-Trong học phần Phát triển Ứng dụng Web, em đã xây dựng dự án website thương mại điện tử ẩm thực mang tên **"Food Bá Khí"**.
+Trong học phần Phát triển Ứng dụng Web, em đã xây dựng dự án website thương mại điện tử ẩm thực mang tên **"TEAM FOOD"**.
 
 * **Vấn đề thực tế:** Khi đi mua sắm hoặc đặt đồ ăn trực tuyến, người dùng thường phân vân về giá giữa các món ăn cùng loại hoặc muốn chọn ra 2-3 món để cân nhắc xem món nào hợp túi tiền hơn trước khi chốt đơn.
 * **Giải pháp của dự án:** **Food Bá Khí** không chỉ mang lại giao diện đặt món trực quan, bắt mắt mà còn tích hợp tính năng **So sánh giá đa món ăn** ngay tại trang chủ, giúp người dùng dễ dàng đưa ra quyết định chọn món nhanh chóng.
