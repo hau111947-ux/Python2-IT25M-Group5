@@ -1,7 +1,7 @@
 **ĐỀ TÀI XÂY DỰNG WEBSITE MÓN ĂN**
 # 🍜 BÀI GIỚI THIỆU DỰ ÁN: WEBSITE "TEAM FOOD"
 > **Môn học:** Phát triển ứng dụng Web với Python & Django  
-> **Sinh viên Nhóm 5:** 1.Trần Văn Anh Khoa , 2. Đỗ Văn Hậu , 3. Võ Hoàng Khanh , 4.Nguyễn Gia Huy
+> **Sinh viên Nhóm 5:** 1. Võ Hoàng Khanh, 2. Đỗ Văn Hậu , 3. Trần Văn Anh Khoa , 4. Nguyễn Gia Huy
 > **Lớp:** IT25M — Phân hiệu Trường Đại học Đông Á  
 > **Trạng thái:** Đã hoàn thành các chức năng giao diện và logic cốt lõi  
 
